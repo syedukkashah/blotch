@@ -10,17 +10,6 @@ A desktop notch written in [Blood](https://github.com/anomalyco/blood), for the 
 
 [![blotch showing agent limits, controlling Spotify and matching three wallpapers](docs/demo.webp)](docs/demo.mp4)
 
-Click it for the [full-size video](docs/demo.mp4).
-
-- It finds the AI agents you are signed in to by itself, and shows how much of their limits is used: Claude, Codex, Gemini, Cursor, Grok Bot, Grok and Muse.
-- The pill shows one agent. Hover to see its limits and when they reset, and click another agent's icon to switch to it. The ring around each icon fills with its tightest limit, and turns red near the end.
-- While Spotify is open, the card also shows the song and its cover, with previous, play/pause and next buttons.
-- The pill and the card show how busy the processor and the graphics card are and how full the memory is. The card adds temperatures. With two graphics cards, it shows the busier one. On Windows, the processor's temperature comes from the PC's own sensor zone, which some PCs lack. On Linux, only some graphics drivers tell their load, mainly AMD's.
-- It takes its colours from the desktop wallpaper and follows it when it changes.
-- It shows over the desktop and hides while an app reaches the top of the screen, so it never covers browser tabs. To open the card over an app, rest the pointer on the middle of the top edge.
-- When it starts, it greets you with a line that suits the time of day.
-- A shortcut slides it away and back. On Windows, blotch asks for one the first time it runs. Its icon in the taskbar's notification area (under hidden icons at first) does the same with a click, and its menu can change the shortcut or quit. After quitting, the shortcut opens blotch again: a small `blotch.exe` stays behind to listen for it until you sign out.
-
 ## Install on Windows
 
 blotch runs on 64-bit Windows 10 and 11, on a processor with AVX2 (from about 2013 or later). In PowerShell:
